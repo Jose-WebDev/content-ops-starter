@@ -289,11 +289,11 @@ sections:
       thrive. Our company is dedicated to understanding your unique challenges and
       creating custom solutions that drive real results.
 
-
       We believe in building long-term partnerships with our clients, providing ongoing
       support and maintenance to ensure your software continues to perform at its best.
       Whether you're a startup looking to build your first application or an established
       business seeking to modernize your systems, we have the expertise to help you succeed.
+      Location: 41 Heigham Road, E6 2JL, United Kingdom
     actions:
       - label: Contact Us Today
         url: '#contact'
